@@ -4,11 +4,11 @@ easily. The users of **UdderHealthMonitor** should not be bothered with the data
 management themselves. To allow discussions and comparisons between users, well-defined 
 and published indicators for the udder health are calculated.  
 
-![p1](http://github.com/VZoche-Golob/UdderHealthMonitor/tree/master/vignettes/figures/example-report_comments_1a.jpg)  
+![p1](https://github.com/VZoche-Golob/UdderHealthMonitor/tree/master/vignettes/figures/example-report_comments_1a.jpg)  
 **Page 1:** Overview with monthly averages for 24 months   
 
 
-![p2](http://github.com/VZoche-Golob/UdderHealthMonitor/tree/master/vignettes/figures/example-report_comments_2a.jpg)    
+![p2](https://github.com/VZoche-Golob/UdderHealthMonitor/tree/master/vignettes/figures/example-report_comments_2a.jpg)    
 **Page 2:** Udder health indicators     
 
 Monthly values are provided in the figure and the table below it for:   
@@ -30,11 +30,11 @@ Average values for 12 months are provided in the table at the bottom for:
 * Percentage of cows with low chances of cure ("Unheil.")    
 
 
-![p3](http://github.com/VZoche-Golob/UdderHealthMonitor/tree/master/vignettes/figures/example-report_comments_3a.jpg)  
+![p3](https://github.com/VZoche-Golob/UdderHealthMonitor/tree/master/vignettes/figures/example-report_comments_3a.jpg)  
 **Page 3:** Percentage of new infections in 12 months by days in milk   
 
 
-![p4](http://github.com/VZoche-Golob/UdderHealthMonitor/tree/master/vignettes/figures/example-report_comments_4a.jpg)    
+![p4](https://github.com/VZoche-Golob/UdderHealthMonitor/tree/master/vignettes/figures/example-report_comments_4a.jpg)    
 **Page 4:** Overview of the metabolic status of the herd    
 
 The scatter plot shows the distribution of the cows' milk fat-protein ratios by 
