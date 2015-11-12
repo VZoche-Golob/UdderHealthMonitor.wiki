@@ -13,8 +13,8 @@ Step 5. Enter the name of the analyst / author that should be used in the report
 When the R prompt is visible again, you should find two new files in the 
 folder of the data file, that you selected in step 3:  
 
-* The Report - `YourSelectedFile_MLPUdderHealthReport_TimeOfAnalysis.pdf`  
-* A Table Of Cows - `YourSelectedFile_alleKuehe_TimeOfAnalysis.csv`  
+* The [Report](Report) - `YourSelectedFile_MLPUdderHealthReport_TimeOfAnalysis.pdf`  
+* A [Table Of Cows](Table Of Cows) - `YourSelectedFile_alleKuehe_TimeOfAnalysis.csv`  
 
 At version 0.1, **UdderHealthMonitor** can only analyse data files in 
 [ADIS/ADED format](http://ian.lkv-nrw.de/index.php?id=308), see section [Data Requirements](https://github.com/VZoche-Golob/UdderHealthMonitor/wiki/Data-Requirements).
