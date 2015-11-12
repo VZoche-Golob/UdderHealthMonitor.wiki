@@ -1,14 +1,14 @@
-1. Start R.
-2. Type at the R prompt and hit `<return>` after each line:  
+Step 1. Start R.  
+Step 2. Type at the R prompt and hit `<return>` after each line:  
 
 ```
   library(UdderHealthMonitor)  
   monitor_SCCUdderHealth()  
 ```
 
-3. Choose the data file to analyse.  
-4. Enter a name / description for the herd that should be used in the report.  
-5. Enter the name of the analyst / author that should be used in the report.  
+Step 3. Choose the data file to analyse.  
+Step 4. Enter a name / description for the herd that should be used in the report.  
+Step 5. Enter the name of the analyst / author that should be used in the report.  
 
 When the R prompt is visible again, you should find two new files in the 
 folder of the data file, that you selected in step 3:  
