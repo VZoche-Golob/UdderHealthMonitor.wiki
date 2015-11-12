@@ -2,4 +2,5 @@
     + [Installation](https://github.com/VZoche-Golob/UdderHealthMonitor/wiki/Installing-UdderHealthMonitor)  
     + [Usage](https://github.com/VZoche-Golob/UdderHealthMonitor/wiki/Using-UdderHealthMonitor)  
         + [Report](https://github.com/VZoche-Golob/UdderHealthMonitor/wiki/The-Report)  
-        + [Table of cows](https://github.com/VZoche-Golob/UdderHealthMonitor/wiki/Table-Of-Cows)  
+        + [Table of cows](https://github.com/VZoche-Golob/UdderHealthMonitor/wiki/Table-Of-Cows)   
+    + [Data requirements](https://github.com/VZoche-Golob/UdderHealthMonitor/wiki/Data-Requirements)  
