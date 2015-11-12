@@ -6,3 +6,4 @@
     + [Data requirements](https://github.com/VZoche-Golob/UdderHealthMonitor/wiki/Data-Requirements)  
     + [Indicators](https://github.com/VZoche-Golob/UdderHealthMonitor/wiki/Indicators)  
     + [Custom report templates](https://github.com/VZoche-Golob/UdderHealthMonitor/wiki/Custom-Report-Templates)  
+    + [Literature](https://github.com/VZoche-Golob/UdderHealthMonitor/wiki/Literature)  
