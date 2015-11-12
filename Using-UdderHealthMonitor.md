@@ -17,7 +17,7 @@ folder of the data file, that you selected in step 3:
 * A Table Of Cows - `YourSelectedFile_alleKuehe_TimeOfAnalysis.csv`  
 
 At version 0.1, **UdderHealthMonitor** can only analyse data files in 
-[ADIS/ADED format](http://ian.lkv-nrw.de/index.php?id=308), see section Data Requirements.
+[ADIS/ADED format](http://ian.lkv-nrw.de/index.php?id=308), see section [Data Requirements](https://github.com/VZoche-Golob/UdderHealthMonitor/wiki/Data-Requirements).
 
 
 
