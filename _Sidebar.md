@@ -4,3 +4,4 @@
         + [Report](https://github.com/VZoche-Golob/UdderHealthMonitor/wiki/The-Report)  
         + [Table of cows](https://github.com/VZoche-Golob/UdderHealthMonitor/wiki/Table-Of-Cows)   
     + [Data requirements](https://github.com/VZoche-Golob/UdderHealthMonitor/wiki/Data-Requirements)  
+    + [Indicators](https://github.com/VZoche-Golob/UdderHealthMonitor/wiki/Indicators)  
