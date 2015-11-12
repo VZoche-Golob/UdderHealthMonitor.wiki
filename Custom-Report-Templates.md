@@ -16,7 +16,7 @@ and call the main function with the additional argument `usertemplate`:
   monitor_SCCUdderHealth(usertemplate = "full/path/to/your/template.Rnw")
 ```
 
-Of course, you can also use the [faster input](Usage) which avoids the dialog boxes.  
+Of course, you can also use the [faster input](Using UdderHealthMonitor) which avoids the dialog boxes.  
 
 ***
 
