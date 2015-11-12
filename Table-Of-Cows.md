@@ -12,4 +12,4 @@ in descending order.
 
 ***
 
-\#1 Files in .csv format can be used in all spreadsheet programs like MS Excel.  
+(\#1): Files in .csv format can be used in all spreadsheet programs like MS Excel.  
