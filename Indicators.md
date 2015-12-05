@@ -2,7 +2,7 @@
 
 SCC is always given in 1000 Cells/ml.  
 
-#### Indicators for the lactation period
+#### Indicators for the lactation period (calculated on a monthly basis)
 
 Name                                                            |  Definition  
 --------------------------------------------------------------- | -----------  
@@ -14,7 +14,7 @@ Percentage of cows with low chances of cure (DLQ 2014)  |  Percentage of cows wi
 
 
 
-#### Indicators for the dry period
+#### Indicators for the dry period (calculated using twelve months)
 
 Name                                              |  Definition  
 ------------------------------------------------- | -----------  
