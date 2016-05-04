@@ -1,4 +1,6 @@
-Before **UdderHealthMonitor** itself can be installed [LaTeX](http://www.latex-project.org/), [R](https://www.r-project.org/), and some R packages have to be installed first.
+Before **UdderHealthMonitor** itself can be installed [LaTeX](http://www.latex-project.org/), [R](https://www.r-project.org/), and some R packages have to be installed first.  
+  
+**NOTE:** If only the function `IndicatorSheet()` will be used, [LaTeX](http://www.latex-project.org/) is not required.
 
 
 
@@ -20,7 +22,7 @@ and a [manual](https://cran.r-project.org/doc/manuals/r-release/R-admin.html).
 
 
 
-#### Install Packages From CRAN
+#### Install Devtools From CRAN
 
 After successfully installing it, start R on your computer. (As this is not the same 
 on all platforms (Linux, Windows, Mac, ...), no description is given here. Please 
@@ -30,16 +32,8 @@ At the R prompt (usually `>`), type or copy and paste the following code complet
 and hit the `<return>` key only once after the final closing bracket.  
 
 ```
-install.packages(c("assertive", 
-                   "devtools", 
-                   "knitr", 
-                   "lattice", 
-                   "magrittr", 
-                   "rmarkdown", 
-                   "svDialogs"))
+install.packages("devtools")
 ```
-
-This will install the required packages that are available from CRAN.  
 
 
 
@@ -52,8 +46,10 @@ use the package [devtools](http://cran.r-project.org/web/packages/devtools/index
 Type at the R prompt the following lines, each followed by a hit to `<return>`:
 
 ```
-  devtools::install_github(repo = "VZoche-Golob/RAdis")
-  devtools::install_github(repo = "VZoche-Golob/UdderHealthMonitor")
+  devtools::install_github(repo = "VZoche-Golob/RAdis", dependencies = TRUE)
+  devtools::install_github(repo = "VZoche-Golob/UdderHealthMonitor", dependencies = TRUE)
 ```
+
+This will install UdderHealthMonitor from Github and the dependencies from CRAN.  
 
 Now, **UdderHealthMonitor** is installed and ready to use.  
